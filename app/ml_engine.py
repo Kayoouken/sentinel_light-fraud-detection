@@ -14,13 +14,13 @@ class AnomalyDetector:
         self.model = IsolationForest(n_estimators=100, contamination=0.1, random_state=42)
         self.model.fit(data)
         joblib.dump(self.model, self.model_path)
-        print("✅ Modelo treinado e salvo!")
+        print("[SISTEMA] Modelo treinado e salvo!")
 
     def load_model(self):
         if os.path.exists(self.model_path):
             self.model = joblib.load(self.model_path)
         else:
-            print("⚠️ Nenhum modelo encontrado. O sistema precisa ser treinado.")
+            print("[AVISO] Nenhum modelo encontrado. O sistema precisa ser treinado.")
 
     def predict(self, features):
         if not self.model:

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+.vscode/
+
+# Docker
+docker-compose.override.yml
+
+# Banco de Dados
+postgres_data/
+*.db
+*.sqlite3
+
+# Modelos (Opcional - mas como é pequeno, podemos subir o .pkl)
+# *.pkl
